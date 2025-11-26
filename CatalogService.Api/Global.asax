@@ -1,0 +1,1 @@
+<%@ Application Codebehind="Global.asax.cs" Inherits="CatalogService.Api.Global" Language="C#" %>
